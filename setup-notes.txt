@@ -1,0 +1,7 @@
+GCC was available from the command line.
+The installed compiler reported MinGW.org GCC 6.3.0-1 with `gcc --version`.
+Created `hello.c` with a minimal C program that prints `Hello, World!`.
+Compiled it with `gcc hello.c -o hello.exe`.
+Ran the executable and confirmed it printed `Hello, World!`.
+No compiler or runtime errors were encountered during this check.
+VS Code and its C/C++ extension were not independently verified in this session.
